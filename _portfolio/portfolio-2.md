@@ -11,5 +11,6 @@ collection: portfolio
 [Detail your mathematical derivations for angle misalignment and physical setup...]
 
 ## Experimental Results
-<img src="/images/thz-snr-plot.png" alt="SNR vs Angle Misalignment Plot" width="600"/>
-[View First-Author Poster](/files/poster_eng.pdf){:target="_blank" .btn .btn--info}
+<img src="/images/500x300.png" alt="SNR vs Angle Misalignment Plot" width="600"/>
+
+[View poster](/files/poster_eng.pdf){: .btn .btn--primary target="_blank"}
