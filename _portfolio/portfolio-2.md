@@ -12,11 +12,13 @@ The uncompressed 4K ultra-high-definition video information is digitally modulat
 After traversing the wireless channel, the terahertz signal is down-converted to the baseband frequency through envelope detection, and it is converted into a digital signal of photocurrent.
 
 ## Angle Misalignment
-<img src="/images/tera_f2b.png" alt="The comparison between the experimental and simulation results" width="600"/>
+<img src="/images/tera_f2b.jpg" alt="The comparison between the experimental and simulation results" width="600"/>
 
 The THz emitter is rotated for +18° and -18° according to the straight line between emitter and detector. The figure demostrates the comparison between the experimental and simulation results.
+
+[View poster](/files/poster_eng.pdf){: .btn .btn--primary target="_blank"}
 
 ## Experimental Results
 <img src="/images/500x300.png" alt="SNR vs Angle Misalignment Plot" width="600"/>
 
-[View poster](/files/poster_eng.pdf){: .btn .btn--primary target="_blank"}
+
