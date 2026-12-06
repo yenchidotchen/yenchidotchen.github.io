@@ -1,6 +1,6 @@
 ---
 title: "Terahertz Wireless Communication System"
-excerpt: "Investigating SNR degradation in THz OFDM transmissions via diode receivers. <br/><img src='/images/500x300.png'>"
+excerpt: "Investigating SNR degradation in THz OFDM transmissions via diode receivers. <br/><img src='/images/tera_comp.png'>"
 collection: portfolio
 ---
 
@@ -18,7 +18,9 @@ The THz emitter is rotated for +18° and -18° according to the straight line be
 
 [View poster](/files/poster_eng.pdf){: .btn .btn--primary target="_blank"}
 
-## Experimental Results
-<img src="/images/500x300.png" alt="SNR vs Angle Misalignment Plot" width="600"/>
+## Competition
+<img src="/images/tera_comp.png" alt="National competition" width="600"/>
+
+Our team won the fourth place among 150 teams!
 
 
