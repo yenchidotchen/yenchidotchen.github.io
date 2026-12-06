@@ -1,6 +1,6 @@
 ---
 title: "Terahertz Wireless Communication System"
-excerpt: "Investigating SNR degradation in THz OFDM transmissions via diode receivers. <br/><img src='/images/tera_comp.png'>"
+excerpt: "Investigating SNR degradation in THz OFDM transmissions via diode receivers. <br/><img src='/images/tera_comp.png' width='600'>"
 collection: portfolio
 ---
 
