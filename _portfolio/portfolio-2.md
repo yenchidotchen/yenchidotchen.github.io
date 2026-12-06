@@ -4,7 +4,8 @@ excerpt: "Investigating SNR degradation in THz OFDM transmissions via diode rece
 collection: portfolio
 ---
 
-## The Problem
+## System Structure
+<img src="/images/tera_ss.png" alt="SNR vs Angle Misalignment Plot" width="600"/>
 [1-2 sentences on the gap in THz video transmission]
 
 ## Methodology & Approach 
