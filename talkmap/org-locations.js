@@ -10,9 +10,9 @@ var addressPoints = [
     -0.1277653
   ],
   [
-    "Conference Proceeding talk 3 on Relevant Topic in Your Field<br />Testing Institute of America 2014 Annual Conference; Los Angeles, CA, USA",
-    34.0536923,
-    -118.2427676
+    "On Optimal Finite-length Vector Linear Codes in Broadcast Packet Erasure Channels with Feedback<br />IEEE ISIT; Guangzhou, China",
+    23.1288429,
+    113.2589581
   ],
   [
     "SNR Analysis of PIN-PD based on Terahertz Communication System Links with Misalignment<br />National Cheng Kung University; Tainan, Taiwan",
