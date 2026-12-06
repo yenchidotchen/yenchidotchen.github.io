@@ -18,10 +18,10 @@ The THz emitter is rotated for +18° and -18° according to the straight line be
 
 [View poster](/files/poster_eng.pdf){: .btn .btn--primary target="_blank"}
 
-## Angle Misalignment
-<img src="/images/tera_qam.jpg" alt="QAM to BER" width="600"/>
+## Modulation Order Effects
+<img src="/images/tera_qam.png" alt="QAM to BER" width="600"/>
 
-The THz emitter is rotated for +18° and -18° according to the straight line between emitter and detector. The figure demostrates the comparison between the experimental and simulation results.
+This figure plots the Bit Error Rate (BER) for a 350 GHz wireless communication link at a 400 cm distance, testing bandwidths from 2 to 6 GBW across 4-QAM to 64-QAM modulation schemes.
 
 ## Competition
 <img src="/images/tera_comp.png" alt="National competition" width="600"/>
