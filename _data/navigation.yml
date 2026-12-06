@@ -14,11 +14,20 @@ main:
   - title: "Research"
     url: /publications/
 
+  - title: "Talks"
+    url: /talks/  
+
+  - title: "Portfolio"
+    url: /portfolio/
+    
   - title: "TA"
     url: /teaching/
-    
+
   - title: "CV"
-    url: /files/CV_YCC_simp.pdf
+    url: /cv/
+    
+ # - title: "CV"
+ #   url: /files/CV_YCC_simp.pdf
     
   # - title: "Guide"
   #   url: /markdown/
