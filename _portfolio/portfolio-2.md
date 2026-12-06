@@ -1,6 +1,6 @@
 ---
 title: "Terahertz Wireless Communication System"
-excerpt: "Investigating SNR degradation in THz OFDM transmissions via diode receivers. <br/><img src='/images/tera_comp.png' width='600'>"
+excerpt: "Investigating SNR degradation in THz OFDM transmissions via diode receivers. <br/><img src='/images/tera_ss.png' width='600'>"
 collection: portfolio
 ---
 
@@ -17,6 +17,11 @@ After traversing the wireless channel, the terahertz signal is down-converted to
 The THz emitter is rotated for +18° and -18° according to the straight line between emitter and detector. The figure demostrates the comparison between the experimental and simulation results.
 
 [View poster](/files/poster_eng.pdf){: .btn .btn--primary target="_blank"}
+
+## Angle Misalignment
+<img src="/images/tera_qam.jpg" alt="QAM to BER" width="600"/>
+
+The THz emitter is rotated for +18° and -18° according to the straight line between emitter and detector. The figure demostrates the comparison between the experimental and simulation results.
 
 ## Competition
 <img src="/images/tera_comp.png" alt="National competition" width="600"/>
