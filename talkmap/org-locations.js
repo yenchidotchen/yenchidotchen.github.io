@@ -15,7 +15,7 @@ var addressPoints = [
     113.2589581
   ],
   [
-    "SNR Analysis of PIN-PD based on Terahertz Communication System Links with Misalignment<br />National Cheng Kung University; Tainan, Taiwan",
+    "SNR Analysis of PIN-PD based on Terahertz Communication System Links with Misalignment<br />Optics & Photonics Taiwan International Conference; Tainan, Taiwan",
     22.9912348,
     120.184982
   ]
