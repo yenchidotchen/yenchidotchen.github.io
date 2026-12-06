@@ -1,28 +1,14 @@
-<!--
 ---
 title: "On Optimal Finite-length Vector Linear Codes in Broadcast Packet Erasure Channels with Feedback"
 collection: publications
 category: manuscripts
 excerpt: 'This paper is about the number 3. The number 4 is left for future work.'
 date: 2026-08-22
-venue: 'Journal 1'
+venue: 'IEEE ISIT'
 slidesurl: 'https://academicpages.github.io/files/slides3.pdf'
 paperurl: 'https://academicpages.github.io/files/paper3.pdf'
 citation: 'Your Name, You. (2015). &quot;Paper Title Number 3.&quot; <i>Journal 1</i>. 1(3).'
 ---
 
 The contents above will be part of a list of publications, if the user clicks the link for the publication than the contents of section will be rendered as a full page, allowing you to provide more information about the paper for the reader. When publications are displayed as a single page, the contents of the above "citation" field will automatically be included below this section in a smaller font.
--->
 
----
-title: "On Optimal Finite-length Vector Linear Codes in Broadcast Packet Erasure Channels with Feedback"
-collection: talks
-type: "Oral Presentation"
-permalink: /talks/2014-03-01-talk-3
-venue: "IEEE ISIT"
-date: 2026-07-02
-location: "Guangzhou, China"
----
-
-This is a description of your conference proceedings talk, note the different field in type. You can put anything in this field.
-[View slides](/files/ISIT26_YCChen.pdf){: .btn .btn--primary target="_blank"}
