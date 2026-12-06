@@ -10,11 +10,8 @@
 main:
   - title: "About"
     url: /
-    
-  - title: "Publications"
-    url: /publications/
 
-  - title: "Presentations"
+  - title: "Publications"
     url: /talks/  
 
   - title: "Portfolio"
