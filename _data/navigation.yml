@@ -12,6 +12,9 @@ main:
     url: /
 
   - title: "Publications"
+    url: /publications/  
+  
+  - title: "Publications"
     url: /talks/  
 
   - title: "Portfolio"
