@@ -17,14 +17,11 @@ main:
   - title: "Research"
     url: /portfolio/
     
-  - title: "TA"
-    url: /teaching/
+  # - title: "TA"
+  #  url: /teaching/
 
   - title: "CV"
     url: /cv/
-    
- # - title: "CV"
- #   url: /files/CV_YCC_simp.pdf
     
   # - title: "Guide"
   #   url: /markdown/
