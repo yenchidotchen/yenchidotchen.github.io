@@ -3,7 +3,7 @@ title: "Principles of Communications"
 collection: teaching
 type: "Undergraduate course"
 permalink: /teaching/2014-spring-teaching-1
-venue: "National Taiwan University, EE Department"
+venue: "NTU, Electrical and Engineering Department"
 date: 2024-09-01
 location: "Taipei, Taiwan"
 ---
