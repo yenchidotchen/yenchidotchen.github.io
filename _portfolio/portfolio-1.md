@@ -1,6 +1,6 @@
 ---
 title: "Master's Thesis"
-excerpt: "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+excerpt: "On Optimal Finite-length Vector Linear Codes in a Broadcast Packet Erasure Channel with Feedback<br/><img src='/images/500x300.png'>"
 collection: portfolio
 ---
 
