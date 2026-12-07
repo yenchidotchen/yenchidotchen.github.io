@@ -21,12 +21,14 @@ Erasure Channel: packets either arrive intact or are erased
 
 Feedback: transmitter knows the channel state at the end of every time slot
 
-## Converse
-<img src="/images/tera_f2b.jpg" alt="The comparison between the experimental and simulation results" width="600"/>
+## Converse and Achievability
+<img src="/images/ms_tree.png" alt="MDP tree to INC tree" width="600"/>
 
 Define a Markov Decision Process (MDP) problem, aiming for maximum success probability.
 Apply dynamic programming to solve the MDP problem backward.
-The result would be a optimal MDP policy tree.
+The result would be a optimal MDP policy tree with a converse bound of success probability.
+
+Based on the previous MDP policy tree, construct Network Coding tree that reaches the same maximum success probability.
 
 ## Achievability
 <img src="/images/tera_qam.png" alt="QAM to BER" width="600"/>
