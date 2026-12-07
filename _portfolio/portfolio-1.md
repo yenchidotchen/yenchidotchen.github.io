@@ -8,11 +8,17 @@ collection: portfolio
 <img src="/images/tera_ss.png" alt="System Structure" width="600"/>
 
 On Optimal: Find the coding strategy that reaches the converse
+
 Finite-length: length T < 14
+
 Vector: N (>=2) coding operations per time slot
+
 Linear Codes: Network coding
-Broadcast Packet: Send packets to two user simultaneously
+
+Broadcast Packet: Send packets to two users simultaneously
+
 Erasure Channel: packets either arrive intact or are erased
+
 Feedback: transmitter knows the channel state at the end of every time slot
 
 ## Angle Misalignment
