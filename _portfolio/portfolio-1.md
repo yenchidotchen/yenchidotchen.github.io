@@ -1,11 +1,11 @@
 ---
 title: "Master's Thesis"
-excerpt: "On Optimal Finite-length Vector Linear Codes in a Broadcast Packet Erasure Channel with Feedback<br/><img src='/images/500x300.png'>"
+excerpt: "On Optimal Finite-length Vector Linear Codes in a Broadcast Packet Erasure Channel with Feedback<br/><img src='/images/ms_ss.png'>"
 collection: portfolio
 ---
 
 ## System Structure
-<img src="/images/tera_ss.png" alt="System Structure" width="600"/>
+<img src="/images/ms_ss.png" alt="System Structure" width="600"/>
 
 On Optimal: Find the coding strategy that reaches the converse
 
@@ -30,7 +30,6 @@ The result would be a optimal MDP policy tree with a converse bound of success p
 
 Based on the previous MDP policy tree, construct Network Coding tree that reaches the same maximum success probability.
 
-## Achievability
-<img src="/images/tera_qam.png" alt="QAM to BER" width="600"/>
+## Proofs
 
 Based on the previous MDP policy, construct Network Coding tree that reaches the same maximum success probability.
