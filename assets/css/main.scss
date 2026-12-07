@@ -43,3 +43,10 @@
     padding-left: 4em !important; /* Increase or decrease this number to adjust the gap */
   }
 }
+
+/* Disable hover underline and pointer cursor ONLY for talks */
+.talk-title-static, 
+.talk-title-static:hover {
+  text-decoration: none !important;
+  cursor: default !important;
+}
