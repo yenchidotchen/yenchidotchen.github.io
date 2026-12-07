@@ -21,14 +21,13 @@ Erasure Channel: packets either arrive intact or are erased
 
 Feedback: transmitter knows the channel state at the end of every time slot
 
-## Angle Misalignment
+## Converse
 <img src="/images/tera_f2b.jpg" alt="The comparison between the experimental and simulation results" width="600"/>
 
-The THz emitter is rotated by +18° and -18° relative to the straight line between the emitter and detector. The figure compares SNR degradation between experimental and simulation results.
+Define a Markov Decision Process (MDP) problem, aiming for maximum success probability.
+Apply dynamic programming to solve the MDP problem backward.
 
-[View poster](/files/poster_eng.pdf){: .btn .btn--primary target="_blank"}
-
-## Modulation Order Effects
+## Achievability
 <img src="/images/tera_qam.png" alt="QAM to BER" width="600"/>
 
-This figure plots the Bit Error Rate (BER) for a 350 GHz wirele
+Based on the previous MDP strategy, construct Network Coding that reaches the maximum success probability.
