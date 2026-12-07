@@ -26,8 +26,9 @@ Feedback: transmitter knows the channel state at the end of every time slot
 
 Define a Markov Decision Process (MDP) problem, aiming for maximum success probability.
 Apply dynamic programming to solve the MDP problem backward.
+The result would be a optimal MDP policy tree.
 
 ## Achievability
 <img src="/images/tera_qam.png" alt="QAM to BER" width="600"/>
 
-Based on the previous MDP strategy, construct Network Coding that reaches the maximum success probability.
+Based on the previous MDP policy, construct Network Coding tree that reaches the same maximum success probability.
