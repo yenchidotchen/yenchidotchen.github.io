@@ -1,6 +1,6 @@
 ---
-title: "Terahertz Wireless Communication System"
-excerpt: "Investigating SNR degradation in THz OFDM transmissions via diode receivers. <br/><img src='/images/tera_ss.png' width='600'>"
+title: "Undergraduate Research"
+excerpt: "Terahertz Wireless Communication System <br/><img src='/images/tera_ss.png' width='600'>"
 collection: portfolio
 ---
 
@@ -14,18 +14,18 @@ After traversing the wireless channel, the terahertz signal is down-converted to
 ## Angle Misalignment
 <img src="/images/tera_f2b.jpg" alt="The comparison between the experimental and simulation results" width="600"/>
 
-The THz emitter is rotated for +18° and -18° according to the straight line between emitter and detector. The figure demostrates the comparison between the experimental and simulation results.
+The THz emitter is rotated by +18° and -18° relative to the straight line between the emitter and detector. The figure compares SNR degradation between experimental and simulation results.
 
 [View poster](/files/poster_eng.pdf){: .btn .btn--primary target="_blank"}
 
 ## Modulation Order Effects
 <img src="/images/tera_qam.png" alt="QAM to BER" width="600"/>
 
-This figure plots the Bit Error Rate (BER) for a 350 GHz wireless communication link at a 400 cm distance, testing bandwidths from 2 to 6 GBW across 4-QAM to 64-QAM modulation schemes.
+This figure plots the Bit Error Rate (BER) for a 350 GHz wireless communication link at a distance of 400 cm, testing bandwidths from 2 to 6 GBW across 4-QAM to 64-QAM modulation schemes.
 
 ## Competition
 <img src="/images/tera_comp.png" alt="National competition" width="600"/>
 
-Our team won the fourth place among 150 teams!
+Our team won fourth place among 150 teams!
 
 
