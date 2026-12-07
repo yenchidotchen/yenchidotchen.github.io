@@ -1,6 +1,6 @@
 ---
 title: "Master's Thesis"
-excerpt: "On Optimal Finite-length Vector Linear Codes in a Broadcast Packet Erasure Channel with Feedback<br/><img src='/images/ms_ss.png'>"
+excerpt: "On Optimal Finite-length Vector Linear Codes in a Broadcast Packet Erasure Channel with Feedback<br/><img src='/images/ms_ss.png' width='600'>"
 collection: portfolio
 ---
 
