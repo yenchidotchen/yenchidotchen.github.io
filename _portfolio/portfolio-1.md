@@ -29,7 +29,3 @@ Apply dynamic programming to solve the MDP problem backward.
 The result would be an optimal MDP policy tree with a converse bound on the success probability.
 
 Based on the previous MDP policy tree, construct a Network Coding tree that reaches the same maximum success probability.
-
-## Proofs
-
-Based on the previous MDP policy, construct Network Coding tree that reaches the same maximum success probability.
