@@ -1,6 +1,6 @@
 ---
-title: "Undergraduate Research"
-excerpt: "Terahertz Wireless Communication System <br/><img src='/images/tera_ss.png' width='600'>"
+title: "Terahertz Wireless Communication System"
+excerpt: "<img src='/images/tera_ss.png' width='600'>"
 collection: portfolio
 ---
 
