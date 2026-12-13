@@ -50,3 +50,8 @@
   text-decoration: none !important;
   cursor: default !important;
 }
+
+/* Left-align the page title instead of justify */
+.page__title {
+  text-align: left !important;
+}
