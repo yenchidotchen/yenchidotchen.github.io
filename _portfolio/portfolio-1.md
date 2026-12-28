@@ -33,4 +33,6 @@ The result would be an optimal MDP policy tree with a converse bound on the succ
 
 Based on the previous MDP policy tree, construct a Network Coding tree that reaches the same maximum success probability.
 
-[View poster](/files/poster_eng.pdf){: .btn .btn--primary target="_blank"}
+## Contributions
+Please find my current oral defense slides below.
+[View slides](/files/MSDefense_YCChen.pdf){: .btn .btn--primary target="_blank"}
