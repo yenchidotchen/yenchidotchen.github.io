@@ -4,7 +4,7 @@ excerpt: "<img src='/images/ms_ss.png' width='600'>"
 collection: portfolio
 ---
 
-## Full Topic
+## Full Thesis Title
 On Optimal Finite-length Vector Linear Codes in a Broadcast Packet Erasure Channel with Feedback
 
 ## System Structure
