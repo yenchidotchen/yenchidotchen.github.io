@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-[View Full CV](/files/CV_YCC_simp.pdf){: .btn .btn--primary target="_blank"}
+[View simplified CV](/files/CV_YCC_simp.pdf){: .btn .btn--primary target="_blank"}
 
 <!-- 
 Education
